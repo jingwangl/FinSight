@@ -1,0 +1,41 @@
+{
+  "output": "data/runs/correlation-fusion",
+  "visual_cache": "data/runs/colqwen2-center-only-v1",
+  "text_cache": "data/runs/qwen3-embedding-0.6b-rrf",
+  "depth": 200,
+  "top_k": 10,
+  "correlation_scale": 1.4,
+  "max_strength": 1.5,
+  "primary": "log.correlation",
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "rrf_k": 60,
+  "bootstrap": {
+    "seed": 42,
+    "replicates": 10000
+  },
+  "split": {
+    "development": [
+      "ARMK",
+      "AEP",
+      "COP",
+      "ALNY",
+      "C",
+      "COST",
+      "AXON",
+      "DRI",
+      "TSCO"
+    ],
+    "confirmation": [
+      "BLBD",
+      "COLM",
+      "ADI",
+      "GD",
+      "MRK",
+      "CVNA",
+      "MTB"
+    ]
+  }
+}

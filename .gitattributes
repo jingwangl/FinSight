@@ -1,0 +1,6 @@
+# The score cache records SHA-256 of source files. Use the same bytes on all platforms.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
